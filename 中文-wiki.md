@@ -51,7 +51,7 @@ Surround.vim 用于 圆括号、方括号、引号、XML 标签等等。该插�
 
 这个插件对于 HTML 和 XML 编辑非常强大，这是一个目前在 Vim 领域似乎没有得到充分满足的利基市场。（与 HTML/XML插入相反 ，有许多插件可用）。同时添加、更改和删除标签对是轻而易举的。
 
-如果你安装了 [repeat.vim](https://github.com/tpope/vim-repeat)  <b> "." </b>命令将 作用于 <b>ds</b>, <b>cs</b>, 和 <b>yss</b> 
+如果你安装了 [repeat.vim](https://github.com/tpope/vim-repeat)  `.` 命令将 作用于 <b>ds</b>, <b>cs</b>, 和 <b>yss</b> 
 
 ## 安装
 
